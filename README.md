@@ -7,4 +7,3 @@
         $\large\textsf{\color{#8c3838}⠀estp , lse , 8w7 , so/sp872 , vfle , sang-dom , s[L]Ue/I/ , npbv , chao-good , /M/ct[I]xeG}$ 
   </table>
 </div>
- 
